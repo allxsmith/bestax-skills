@@ -112,7 +112,7 @@ Your agent starts the server with this command, the same one in
 `.claude-plugin/plugin.json`, `gemini-extension.json` and `mcp.json`:
 
 ```text
-npx -y bestax-mcp@1.19.7
+npx -y bestax-mcp@1.19.11
 ```
 
 The server reads these environment variables, all optional:
