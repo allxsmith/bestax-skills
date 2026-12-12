@@ -6,7 +6,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "bestax-mcp@1.20.2"
+        "bestax-mcp@1.20.3"
       ]
     }
   }
